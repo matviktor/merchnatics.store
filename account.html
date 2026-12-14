@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Demo account screen. Nothing is stored on a server.">
+  <title>Account</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="account" data-title="Account">
+  <main id="page">
+    <header class="page-head">
+      <p class="kicker">Account</p>
+      <h1>Sign in</h1>
+      <p class="deck">A demonstration screen. There is no account system and nothing is sent.</p>
+    </header>
+    <form id="account-form" class="form-narrow form-grid" novalidate>
+      <p id="account-status" class="error field-span" role="alert"></p>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="username" aria-describedby="email-error">
+        <p class="error" id="email-error"></p>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-error">
+        <p class="error" id="password-error"></p>
+      </div>
+      <div class="field-span"><button class="btn btn-fill" type="submit">Sign in</button></div>
+    </form>
+    <div id="account-success" class="success" hidden tabindex="-1">
+      <p class="kicker">Demo</p>
+      <h2>Noted on this device.</h2>
+      <p id="account-copy"></p>
+    </div>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="data/products.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/plates.js"></script>
+  <script src="js/shell.js"></script>
+  <script>
+    var form = document.getElementById("account-form");
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      clearFormErrors(form);
+      var email = document.getElementById("email");
+      var password = document.getElementById("password");
+      setFieldError(email, isEmail(email.value) ? "" : "Enter a valid email.");
+      setFieldError(password, password.value.trim().length >= 6 ? "" : "Use at least 6 characters.");
+      if (!focusFirstInvalid(form)) {
+        document.getElementById("account-status").textContent = "Check the highlighted fields.";
+        return;
+      }
+      form.hidden = true;
+      var success = document.getElementById("account-success");
+      document.getElementById("account-copy").textContent = "Signed in as a demo for " + email.value.trim() + ". Nothing was sent, and no account was created.";
+      success.hidden = false;
+    });
+  </script>
+</body>
+</html>

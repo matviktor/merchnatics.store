@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Demonstration checkout. No payment is processed.">
+  <title>Checkout</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="cart" data-title="Checkout">
+  <main id="page">
+    <noscript><p class="noscript">JavaScript is required for the catalog, cart, and forms.</p></noscript>
+    <header class="page-head">
+      <p class="kicker">Checkout</p>
+      <h1>Mock checkout</h1>
+    </header>
+    <div id="checkout-empty" class="empty" hidden>
+      <h2>The cart is empty</h2>
+      <p class="deck">Add a sample piece before this demonstration.</p>
+      <a class="btn btn-fill" href="shop.html">Shop the floor</a>
+    </div>
+    <div id="checkout-layout" class="checkout-layout">
+      <div>
+        <p class="kicker">In the cart</p>
+        <div id="checkout-summary"></div>
+      </div>
+      <form id="checkout-form" class="form-grid" novalidate>
+        <p class="banner field-span">Demonstration checkout. No payment is processed and nothing is sent. Use any 16-digit number.</p>
+        <p id="checkout-status" class="error field-span" role="alert"></p>
+        <div class="field">
+          <label for="ship-name">Full name</label>
+          <input id="ship-name" name="name" type="text" autocomplete="name" aria-describedby="ship-name-error">
+          <p class="error" id="ship-name-error"></p>
+        </div>
+        <div class="field">
+          <label for="ship-email">Email</label>
+          <input id="ship-email" name="email" type="email" autocomplete="email" aria-describedby="ship-email-error">
+          <p class="error" id="ship-email-error"></p>
+        </div>
+        <div class="field field-span">
+          <label for="address">Address</label>
+          <input id="address" name="address" type="text" autocomplete="street-address" aria-describedby="address-error">
+          <p class="error" id="address-error"></p>
+        </div>
+        <div class="field">
+          <label for="city">City</label>
+          <input id="city" name="city" type="text" autocomplete="address-level2" aria-describedby="city-error">
+          <p class="error" id="city-error"></p>
+        </div>
+        <div class="field">
+          <label for="postal">Postal code</label>
+          <input id="postal" name="postal" type="text" autocomplete="postal-code" aria-describedby="postal-error">
+          <p class="error" id="postal-error"></p>
+        </div>
+        <div class="field field-span">
+          <label for="country">Country</label>
+          <select id="country" name="country" autocomplete="country-name" aria-describedby="country-error">
+            <option value="">Select</option>
+            <option>United States</option>
+            <option>Canada</option>
+            <option>United Kingdom</option>
+            <option>France</option>
+            <option>Japan</option>
+            <option>Other</option>
+          </select>
+          <p class="error" id="country-error"></p>
+        </div>
+        <fieldset class="field field-span">
+          <legend>Mock payment</legend>
+          <div class="form-grid">
+            <div class="field field-span">
+              <label for="card-name">Name on card</label>
+              <input id="card-name" name="card-name" type="text" autocomplete="off" aria-describedby="card-name-error">
+              <p class="error" id="card-name-error"></p>
+            </div>
+            <div class="field field-span">
+              <label for="card-number">Card number</label>
+              <input id="card-number" name="card-number" type="text" inputmode="numeric" autocomplete="off" placeholder="4242 4242 4242 4242" aria-describedby="card-number-error">
+              <p class="error" id="card-number-error"></p>
+            </div>
+            <div class="field">
+              <label for="card-exp">Expiry</label>
+              <input id="card-exp" name="card-exp" type="text" inputmode="numeric" autocomplete="off" placeholder="MM/YY" aria-describedby="card-exp-error">
+              <p class="error" id="card-exp-error"></p>
+            </div>
+            <div class="field">
+              <label for="card-cvc">CVC</label>
+              <input id="card-cvc" name="card-cvc" type="text" inputmode="numeric" autocomplete="off" placeholder="123" aria-describedby="card-cvc-error">
+              <p class="error" id="card-cvc-error"></p>
+            </div>
+          </div>
+        </fieldset>
+        <div class="field-span">
+          <button class="btn btn-fill" type="submit">Complete demo checkout</button>
+        </div>
+      </form>
+    </div>
+    <div id="checkout-success" class="success" hidden tabindex="-1">
+      <p class="kicker">Sample reservation</p>
+      <h2 id="order-code"></h2>
+      <p id="checkout-success-copy"></p>
+      <ul id="checkout-success-list"></ul>
+      <p class="subtotal"><span>Subtotal</span> <strong id="checkout-success-total"></strong></p>
+      <a class="btn" href="shop.html">Back to the floor</a>
+    </div>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="data/products.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/plates.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

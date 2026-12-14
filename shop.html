@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Shop the sample floor by category, price, condition grade, and verification.">
+  <title>Shop</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="shop" data-title="Shop">
+  <main id="page">
+    <noscript><p class="noscript">JavaScript is required for the catalog, cart, and forms.</p></noscript>
+    <header class="page-head">
+      <p class="kicker" id="shop-kicker">Shop</p>
+      <h1 id="shop-title">All merch</h1>
+      <p class="deck" id="shop-deck"></p>
+    </header>
+    <div id="brand-picker" class="brand-picker" aria-label="Brands"></div>
+    <div class="shop-layout">
+      <form id="filters" class="filters" novalidate></form>
+      <div>
+        <div class="result-bar">
+          <p id="result-count" class="result-count"></p>
+          <label class="sort">Sort
+            <select id="sort">
+              <option value="featured">Featured</option>
+              <option value="low">Price, low to high</option>
+              <option value="high">Price, high to low</option>
+              <option value="name">Name</option>
+            </select>
+          </label>
+        </div>
+        <div id="grid" class="product-grid"></div>
+      </div>
+    </div>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="data/products.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/plates.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

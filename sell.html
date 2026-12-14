@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Sell pre-owned merch to the desk. This form stays in the browser.">
+  <title>Sell to us</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="sell" data-title="Sell to us">
+  <main id="page">
+    <noscript><p class="noscript">JavaScript is required for the catalog, cart, and forms.</p></noscript>
+    <header class="page-head">
+      <p class="kicker">Archive buying</p>
+      <h1>Sell to us</h1>
+      <p class="deck">We buy pre-owned, collectible, authentic merch. The desk is selective. Not every piece is taken. This form does not send anything.</p>
+    </header>
+    <ol class="steps">
+      <li><span class="step-no">01</span><h3>Describe it</h3><p>Item, category, brand or origin, photographs, and the price you want.</p></li>
+      <li><span class="step-no">02</span><h3>We review</h3><p>Authentication and condition, on the evidence in front of the desk.</p></li>
+      <li><span class="step-no">03</span><h3>Offer or pass</h3><p>We buy what we would keep. A pass is part of the edit.</p></li>
+      <li><span class="step-no">04</span><h3>Ship, then pay</h3><p>That is the real operation. This prototype stops at the note on your device.</p></li>
+    </ol>
+    <form id="sell-form" class="form-narrow form-grid" novalidate>
+      <p id="sell-status" class="error field-span" role="alert"></p>
+      <div class="field">
+        <label for="item">Item</label>
+        <input id="item" name="item" type="text" maxlength="120" autocomplete="off" aria-describedby="item-error">
+        <p class="error" id="item-error"></p>
+      </div>
+      <div class="field">
+        <label for="category">Category</label>
+        <select id="category" name="category" aria-describedby="category-error">
+          <option value="">Select a category</option>
+        </select>
+        <p class="error" id="category-error"></p>
+      </div>
+      <div class="field field-span">
+        <label for="origin">Brand / origin</label>
+        <input id="origin" name="origin" type="text" maxlength="160" autocomplete="off" aria-describedby="origin-error">
+        <p class="error" id="origin-error"></p>
+      </div>
+      <div class="field field-span">
+        <span class="kicker" id="photo-label">Photographs</span>
+        <label class="upload">
+          <input id="photos" name="photos" type="file" accept="image/*" multiple aria-labelledby="photo-label" aria-describedby="photo-error">
+          Add photographs
+        </label>
+        <ul id="previews" class="previews"></ul>
+        <p class="error" id="photo-error"></p>
+      </div>
+      <div class="field">
+        <label for="price">Asking price</label>
+        <input id="price" name="price" type="text" inputmode="decimal" autocomplete="off" aria-describedby="price-error">
+        <p class="error" id="price-error"></p>
+      </div>
+      <div class="field">
+        <label for="contact-name">Contact name</label>
+        <input id="contact-name" name="contact-name" type="text" maxlength="80" autocomplete="name" aria-describedby="name-error">
+        <p class="error" id="name-error"></p>
+      </div>
+      <div class="field field-span">
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" maxlength="120" autocomplete="email" aria-describedby="email-error">
+        <p class="error" id="email-error"></p>
+      </div>
+      <div class="field field-span">
+        <label for="note">Note <span class="fine">(optional)</span></label>
+        <textarea id="note" name="note" maxlength="2000"></textarea>
+      </div>
+      <div class="field-span">
+        <button class="btn btn-fill" type="submit">Submit piece</button>
+        <p class="fine">Submission stays in this browser. Nothing is uploaded.</p>
+      </div>
+    </form>
+    <div id="sell-success" class="success" hidden tabindex="-1">
+      <p class="kicker">Noted</p>
+      <h2>Held on this device.</h2>
+      <p id="sell-success-copy"></p>
+      <button class="btn" type="button" id="sell-reset">Submit another</button>
+    </div>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="data/products.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/plates.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/sell.js"></script>
+</body>
+</html>
