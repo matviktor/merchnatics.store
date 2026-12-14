@@ -4,33 +4,48 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="House originals and sample collaborations, sold as new merch.">
+  <meta name="description" content="Brands list new, official merch here.">
   <title>Originals</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body data-page="originals" data-title="Originals & collabs">
+<body data-page="originals" data-title="Originals">
   <main id="page">
     <noscript><p class="noscript">JavaScript is required for the catalog, cart, and forms.</p></noscript>
     <header class="page-head">
       <p class="kicker">New merch</p>
-      <h1>Originals &amp; collabs</h1>
-      <p class="deck">The house line: pieces we cut ourselves, and collaborations with the houses. All of it is new.</p>
+      <h1>Originals</h1>
+      <p class="deck">Brands can list new, official merch here. The pieces below are examples from the catalog.</p>
     </header>
-    <p>Brands’ own new merchandise — not these house pieces — sits on the retail floor, marked new. <a href="shop.html?line=retail">See new retail</a>.</p>
-    <section class="section" aria-labelledby="house-title">
+    <p><a class="btn btn-fill" href="#for-brands">For brands</a></p>
+    <section class="section" aria-labelledby="examples-title">
       <div class="section-head">
-        <p class="kicker">House</p>
-        <h2 id="house-title">Originals</h2>
+        <h2 id="examples-title">Examples</h2>
       </div>
-      <div id="house-grid" class="product-grid"></div>
+      <div id="examples" class="product-grid"></div>
     </section>
-    <section class="section" aria-labelledby="collab-title">
-      <div class="section-head">
-        <p class="kicker">With partners</p>
-        <h2 id="collab-title">Collaborations</h2>
-      </div>
-      <div id="collab-grid" class="product-grid"></div>
+    <section class="section" id="for-brands">
+      <div class="section-head"><h2>For brands</h2></div>
+      <p>If you make new merch and want it listed here, leave a note. The desk will use it when this form opens.</p>
+      <p class="banner">Coming soon. This form is not open yet.</p>
+      <form class="form-narrow form-grid" id="brand-soon" novalidate>
+        <div class="field">
+          <label for="house">Brand</label>
+          <input id="house" name="house" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email">
+        </div>
+        <div class="field field-span">
+          <label for="note">What you want to list</label>
+          <textarea id="note" name="note"></textarea>
+        </div>
+        <div class="field-span">
+          <button class="btn btn-fill" type="submit">For brands</button>
+          <p id="brand-soon-note" class="fine" role="status"></p>
+        </div>
+      </form>
     </section>
   </main>
   <script src="js/config.js"></script>
@@ -40,5 +55,11 @@
   <script src="js/plates.js"></script>
   <script src="js/shell.js"></script>
   <script src="js/originals.js"></script>
+  <script>
+    document.getElementById("brand-soon").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("brand-soon-note").textContent = "Coming soon. This form is not open yet.";
+    });
+  </script>
 </body>
 </html>

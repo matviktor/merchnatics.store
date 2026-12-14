@@ -4,120 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="Consulting for brands that want to create merch, and a retail floor to sell it.">
-  <title>B2B</title>
+  <meta name="description" content="Companies, teams, and events can design their own merch.">
+  <title>Design your own</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
+  <meta http-equiv="refresh" content="0; url=design.html">
 </head>
-<body data-page="b2b" data-title="B2B">
+<body data-page="design" data-title="Design your own">
   <main id="page">
-    <noscript><p class="noscript">JavaScript is required for the catalog, cart, and forms.</p></noscript>
     <header class="page-head">
-      <p class="kicker">B2B</p>
-      <h1>For brands</h1>
-      <p class="deck">Two offers. The desk helps you create merch. The retail platform puts your new merchandise on the floor, beside the archive.</p>
+      <p class="kicker">For companies, teams, and events</p>
+      <h1>Design your own</h1>
+      <p class="deck">This page now lives with the design desk.</p>
+      <p><a class="btn btn-fill" href="design.html">Design your own</a></p>
     </header>
-    <aside class="callout">
-      <p class="kicker">Retail platform</p>
-      <h2>Sell new merch on the floor</h2>
-      <p>Houses that already make goods can sell them here as new retail. Your name, your pieces, next to what we grade and what we cut. The sample floor shows how that counter sits.</p>
-      <a class="btn" href="shop.html?line=retail">See new retail</a>
-    </aside>
-    <section class="section" aria-labelledby="services-title">
-      <div class="section-head">
-        <p class="kicker">Consulting</p>
-        <h2 id="services-title">The desk</h2>
-      </div>
-      <div class="service-grid">
-        <article class="panel"><h3>Merch direction</h3><p>What to make, what to skip, and which object carries the house.</p></article>
-        <article class="panel"><h3>Design editing</h3><p>Shape, cloth, color, and how quiet or loud a piece should be.</p></article>
-        <article class="panel"><h3>Production advising</h3><p>Mills, runs, and what a first drop actually costs.</p></article>
-        <article class="panel"><h3>Drop planning</h3><p>Sequence, quantities, and the story around a release.</p></article>
-        <article class="panel"><h3>Retail placement</h3><p>New pieces sold on this floor, under your name, beside the archive.</p></article>
-      </div>
-    </section>
-    <section class="section" aria-labelledby="process-title">
-      <div class="section-head">
-        <p class="kicker">How it moves</p>
-        <h2 id="process-title">Process</h2>
-      </div>
-      <ol class="steps steps-5">
-        <li><span class="step-no">01</span><h3>Inquiry</h3><p>Tell us the house and whether you need the desk, the floor, or both.</p></li>
-        <li><span class="step-no">02</span><h3>Review</h3><p>We read the world the brand already has.</p></li>
-        <li><span class="step-no">03</span><h3>Concept</h3><p>A short list of objects worth making.</p></li>
-        <li><span class="step-no">04</span><h3>Make</h3><p>Samples, then a run you can stand behind.</p></li>
-        <li><span class="step-no">05</span><h3>Release</h3><p>On your own channels, and on this floor if you want the platform.</p></li>
-      </ol>
-    </section>
-    <section class="section" aria-labelledby="cases-title">
-      <div class="section-head">
-        <p class="kicker">Placeholders</p>
-        <h2 id="cases-title">Case studies</h2>
-      </div>
-      <div class="case-grid">
-        <article class="panel">
-          <p class="kicker">Sample</p>
-          <h3>Case 00 — A cola house cuts a jacket</h3>
-          <p>Koka-Kolo asks the desk for a clothing line. A sample case from the catalog.</p>
-        </article>
-        <article class="panel">
-          <p class="kicker">Sample</p>
-          <h3>Case 00 — A motor house cuts a shoe</h3>
-          <p>Mercator wants a court sneaker. A sample case from the catalog.</p>
-        </article>
-        <article class="panel">
-          <p class="kicker">Sample</p>
-          <h3>Case 00 — A paper extends into objects</h3>
-          <p>Vogeu takes the masthead off the page and onto a tee and a poster set.</p>
-        </article>
-      </div>
-    </section>
-    <section class="section" aria-labelledby="inquiry-title">
-      <div class="section-head">
-        <p class="kicker">Contact</p>
-        <h2 id="inquiry-title">Inquiry</h2>
-      </div>
-      <form id="b2b-form" class="form-narrow form-grid" novalidate>
-        <p id="b2b-status" class="error field-span" role="alert"></p>
-        <div class="field">
-          <label for="house">Brand or house</label>
-          <input id="house" name="house" type="text" maxlength="120" autocomplete="organization" aria-describedby="house-error">
-          <p class="error" id="house-error"></p>
-        </div>
-        <div class="field">
-          <label for="contact-name">Contact name</label>
-          <input id="contact-name" name="contact-name" type="text" maxlength="80" autocomplete="name" aria-describedby="b2b-name-error">
-          <p class="error" id="b2b-name-error"></p>
-        </div>
-        <div class="field field-span">
-          <label for="contact-email">Email</label>
-          <input id="contact-email" name="email" type="email" maxlength="120" autocomplete="email" aria-describedby="b2b-email-error">
-          <p class="error" id="b2b-email-error"></p>
-        </div>
-        <fieldset class="field field-span">
-          <legend>Interest</legend>
-          <label class="choice"><input type="radio" name="interest" value="consulting"> Consulting — create merch</label>
-          <label class="choice"><input type="radio" name="interest" value="retail"> Retail platform — sell new merch</label>
-          <label class="choice"><input type="radio" name="interest" value="both"> Both</label>
-          <p class="error" id="interest-error"></p>
-        </fieldset>
-        <div class="field field-span">
-          <label for="message">Note</label>
-          <textarea id="message" name="message" maxlength="2000" aria-describedby="message-error"></textarea>
-          <p class="error" id="message-error"></p>
-        </div>
-        <div class="field-span">
-          <button class="btn btn-fill" type="submit">Send inquiry</button>
-          <p class="fine">The inquiry stays in this browser. Nothing is sent.</p>
-        </div>
-      </form>
-      <div id="b2b-success" class="success" hidden tabindex="-1">
-        <p class="kicker">Noted</p>
-        <h2>Held on this device.</h2>
-        <p id="b2b-success-copy"></p>
-        <button class="btn" type="button" id="b2b-reset">Send another</button>
-      </div>
-    </section>
   </main>
   <script src="js/config.js"></script>
   <script src="data/products.js"></script>
@@ -125,6 +25,5 @@
   <script src="js/cart.js"></script>
   <script src="js/plates.js"></script>
   <script src="js/shell.js"></script>
-  <script src="js/b2b.js"></script>
 </body>
 </html>

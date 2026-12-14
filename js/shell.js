@@ -12,7 +12,7 @@ function mountChrome() {
   var mark = brandMark();
   var page = document.body.dataset.page || "";
   var i;
-  var cats = "";
+  var cols = "";
   for (i = 0; i < CATEGORIES.length; i++) {
     var category = CATEGORIES[i];
     var houses = housesIn(category.slug);
@@ -21,17 +21,15 @@ function mountChrome() {
     for (b = 0; b < houses.length; b++) {
       brands += '<a href="shop.html?cat=' + encodeURIComponent(category.slug) + "&brand=" + encodeURIComponent(houses[b].name) + '">' + escapeHtml(houses[b].name) + "</a>";
     }
-    var current = page === "shop" ? "" : "";
-    cats +=
-      '<div class="mega">' +
-        '<a class="mega-link" data-nav="' + category.slug + '" href="shop.html?cat=' + encodeURIComponent(category.slug) + '"' + current + ">" + escapeHtml(category.name) + "</a>" +
-        '<div class="mega-panel"><p class="mega-kicker">' + escapeHtml(category.name) + '</p><div class="mega-brands">' + brands + '</div><a class="mega-all" href="shop.html?cat=' + encodeURIComponent(category.slug) + '">Shop all ' + escapeHtml(category.name) + "</a></div>" +
-      "</div>";
+    cols +=
+      '<div class="mega-col"><a class="mega-kicker" href="shop.html?cat=' + encodeURIComponent(category.slug) + '">' + escapeHtml(category.name) + "</a>" +
+      '<div class="mega-brands">' + brands + "</div></div>";
   }
   function topLink(key, href, label) {
     var current = page === key ? ' aria-current="page"' : "";
     return '<a data-nav="' + key + '" href="' + href + '"' + current + ">" + label + "</a>";
   }
+  var shopCurrent = page === "shop" ? ' aria-current="page"' : "";
 
   var header =
     '<a class="skip" href="#page">Skip to content</a>' +
@@ -54,11 +52,16 @@ function mountChrome() {
         "</div>" +
       "</div>" +
       '<nav id="site-nav" class="cat-nav">' +
-        cats +
-        topLink("sell", "sell.html", "Sell to us") +
-        topLink("originals", "originals.html", "Originals & Collabs") +
-        topLink("b2b", "b2b.html", "B2B") +
-        '<a class="nav-extra" href="authenticate.html">How we authenticate</a>' +
+        '<div class="mega">' +
+          '<a class="mega-link" data-nav="shop" href="shop.html"' + shopCurrent + ">Authentics &amp; Pre Used</a>" +
+          '<div class="mega-panel mega-wide">' + cols +
+            '<a class="mega-all" href="shop.html">Shop all authentics</a>' +
+          "</div>" +
+        "</div>" +
+        topLink("sell", "sell.html", "Sell your merch") +
+        topLink("originals", "originals.html", "Originals") +
+        topLink("design", "design.html", "Design your own") +
+        topLink("authenticate", "authenticate.html", "Authenticate") +
       "</nav>" +
     "</header>";
 
@@ -67,15 +70,13 @@ function mountChrome() {
       '<div class="footer-grid">' +
         '<div><p class="wordmark wordmark-sm">' + escapeHtml(mark) + "</p><p>The place you buy merch.</p></div>" +
         '<div><p class="footer-label">Shop</p><ul class="footer-links">' +
-          '<li><a href="shop.html">All merch</a></li>' +
-          '<li><a href="shop.html?line=archive">Pre-owned</a></li>' +
-          '<li><a href="shop.html?line=new">New</a></li>' +
-          '<li><a href="originals.html">Originals &amp; Collabs</a></li>' +
+          '<li><a href="shop.html">Authentics &amp; Pre Used</a></li>' +
+          '<li><a href="sell.html">Sell your merch</a></li>' +
+          '<li><a href="originals.html">Originals</a></li>' +
         "</ul></div>" +
-        '<div><p class="footer-label">Desk</p><ul class="footer-links">' +
-          '<li><a href="sell.html">Sell to us</a></li>' +
-          '<li><a href="b2b.html">B2B</a></li>' +
-          '<li><a href="authenticate.html">How we authenticate</a></li>' +
+        '<div><p class="footer-label">Services</p><ul class="footer-links">' +
+          '<li><a href="design.html">Design your own</a></li>' +
+          '<li><a href="authenticate.html">Authenticate</a></li>' +
           '<li><a href="account.html">Account</a></li>' +
           '<li><a href="cart.html">Cart</a></li>' +
         "</ul></div>" +

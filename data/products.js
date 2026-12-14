@@ -208,7 +208,7 @@ var PRODUCTS = [
     "status": "Unverified",
     "image": "images/nikey-cap.jpg",
     "featured": false,
-    "blurb": "Cap still waiting on origin. Unverified does not mean fake."
+    "blurb": "Cap still waiting on origin. Unverified means origin is not yet confirmed."
   },
   {
     "id": "nikey-tee",

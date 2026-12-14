@@ -1,13 +1,14 @@
-function renderLine(line, mountId) {
+function renderExamples() {
   var list = [];
   var i;
   for (i = 0; i < PRODUCTS.length; i++) {
-    if (PRODUCTS[i].line === line) list.push(PRODUCTS[i]);
+    var line = PRODUCTS[i].line;
+    if (line === "retail" || line === "original" || line === "collab") list.push(PRODUCTS[i]);
+    if (list.length === 8) break;
   }
   var html = "";
-  for (i = 0; i < list.length; i++) html += cardMarkup(list[i], i + 1);
-  document.getElementById(mountId).innerHTML = html || "<p>None in this sample set.</p>";
+  for (i = 0; i < list.length; i++) html += cardMarkup(list[i]);
+  document.getElementById("examples").innerHTML = html || "<p>Examples will be listed here.</p>";
 }
 
-renderLine("original", "house-grid");
-renderLine("collab", "collab-grid");
+renderExamples();

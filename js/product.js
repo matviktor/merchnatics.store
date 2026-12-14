@@ -29,7 +29,7 @@ function authBlock(product) {
       '<dl class="specs">' + rows + "</dl>" +
       gradeScaleMarkup(product.grade) +
       "<p>" + escapeHtml(originCopy(product)) + "</p>" +
-      '<p class="fine">Sample status on this demo catalog. Unverified does not mean fake.</p>' +
+      '<p class="fine">Sample status on this demo catalog. Unverified means origin is not yet confirmed.</p>' +
       '<p><a href="authenticate.html">How we authenticate</a></p>' +
     "</section>"
   );

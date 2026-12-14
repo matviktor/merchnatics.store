@@ -120,10 +120,10 @@ function renderShopHead() {
     kicker.textContent = "Catalog";
     document.title = "Search — " + brandMark();
   } else {
-    title.textContent = "All merch";
-    deck.textContent = "Pre-owned pieces and new retail, on one floor.";
-    kicker.textContent = "Shop";
-    document.title = "Shop — " + brandMark();
+    title.textContent = "Authentics & Pre Used";
+    deck.textContent = "Pre-owned pieces with a verified route, a grade and a status. Browse by category and brand.";
+    kicker.textContent = "The shop";
+    document.title = "Authentics & Pre Used — " + brandMark();
   }
 }
 

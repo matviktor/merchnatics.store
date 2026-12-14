@@ -152,7 +152,9 @@ a { color: inherit; }
   border-top: 1px solid rgba(198, 161, 90, 0.28);
 }
 .cat-nav > a, .mega-link {
-  color: #f6f1e6; text-decoration: none; padding: 0.45rem 0.7rem; font-size: 0.98rem;
+  color: #f6f1e6; text-decoration: none; padding: 0.45rem 0.55rem;
+  font-family: var(--display); font-weight: 200; letter-spacing: 0.01em;
+  text-transform: uppercase; font-size: 0.92rem;
 }
 .cat-nav > a[aria-current="page"], .mega-link:hover, .cat-nav > a:hover { color: var(--gold); }
 .mega { position: relative; }
@@ -163,7 +165,13 @@ a { color: inherit; }
   box-shadow: 0 16px 40px rgba(0,0,0,0.12);
 }
 .mega:hover .mega-panel, .mega:focus-within .mega-panel { display: block; }
-.mega-kicker { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--burgundy); margin: 0 0 0.4rem; }
+.mega:hover .mega-wide, .mega:focus-within .mega-wide, .mega.is-open .mega-wide {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem 1.2rem;
+  width: min(920px, 72vw);
+}
+.mega-kicker { display: block; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--burgundy); margin: 0 0 0.4rem; text-decoration: none; font-family: var(--display); font-weight: 200; }
 .mega-brands { display: grid; gap: 0.25rem; }
 .mega-brands a, .mega-all { text-decoration: none; }
 .mega-brands a:hover, .mega-all:hover { color: var(--burgundy); }
@@ -237,10 +245,11 @@ main { position: relative; z-index: 1; padding: 1.2rem 0 3rem; flex: 1; width: m
 .cat-tile p { color: #efe6d6; }
 .cat-tile:hover { background: var(--oxblood); }
 
-.trio { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.trio a { text-decoration: none; padding: 1rem 1rem 1.1rem; }
-.trio a + a { border-left: 1px solid var(--line); }
-.trio a:hover { background: rgba(122, 30, 46, 0.06); }
+.ways { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 0.2rem 0 0.2rem; }
+.ways a { text-decoration: none; padding: 1rem 0.75rem 1.1rem; }
+.ways a + a { border-left: 1px solid var(--line); }
+.ways a:hover { background: rgba(122, 30, 46, 0.06); }
+.ways h2 { font-size: clamp(1.05rem, 1.4vw, 1.35rem); }
 
 .page-head { margin: 0.4rem 0 1rem; }
 .shop-layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 1.2rem; align-items: start; }
@@ -338,7 +347,7 @@ textarea { min-height: 7rem; resize: vertical; }
   .header-main { grid-template-columns: 1fr auto; }
   .search { grid-column: 1 / -1; order: 3; }
   .product-grid, .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .shop-layout, .pdp, .slide, .footer-grid, .checkout-layout, .service-grid, .case-grid, .auth-steps, .trio { grid-template-columns: 1fr; }
+  .shop-layout, .pdp, .slide, .footer-grid, .checkout-layout, .service-grid, .case-grid, .auth-steps, .ways { grid-template-columns: 1fr; }
   .shop-layout { display: flex; flex-direction: column; }
   .shop-layout > .filters { order: 2; }
   .shop-layout > div { order: 1; }
@@ -353,11 +362,14 @@ textarea { min-height: 7rem; resize: vertical; }
   }
   .cat-nav.is-open { display: flex; }
   .nav-toggle.is-active { position: fixed; top: 0.7rem; right: 0.7rem; z-index: 60; background: var(--char); }
-  .mega-panel { position: static; display: block; background: transparent; color: #f6f1e6; border: 0; box-shadow: none; padding: 0 0 0.6rem 0.8rem; min-width: 0; }
+  .mega-panel, .mega:hover .mega-wide, .mega:focus-within .mega-wide, .cat-nav.is-open .mega-wide {
+    position: static; display: block; width: auto; background: transparent; color: #f6f1e6;
+    border: 0; box-shadow: none; padding: 0 0 0.6rem 0.8rem; min-width: 0;
+  }
   .mega-brands a, .mega-all, .mega-kicker { color: #f0e6d4; }
   .nav-extra { display: inline; }
   .steps, .steps-5 { grid-template-columns: 1fr 1fr; }
-  .trio a + a { border-left: 0; border-top: 1px solid var(--line); }
+  .ways a + a { border-left: 0; border-top: 1px solid var(--line); }
 }
 @media (max-width: 640px) {
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

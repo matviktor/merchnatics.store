@@ -87,7 +87,7 @@ function originCopy(product) {
     return "New " + lineLabel(product.line).toLowerCase() + " merchandise from " + displayBrand(product) + ".";
   }
   if (product.status === "Unverified") {
-    return "Unverified, origin not yet confirmed. The piece is still a commercial yes, and unverified does not mean fake.";
+    return "Unverified, origin not yet confirmed. The piece is still a commercial yes.";
   }
   if (product.route === "brand") {
     return "Authenticated on the brand route: a direct house path, used here for the more valuable sample pieces.";
