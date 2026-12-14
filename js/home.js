@@ -1,8 +1,8 @@
 var SLIDES = [
   { id: "koka-jacket", kicker: "Food & Drinks", title: "The cola jacket", text: "Koka-Kolo track layer. Pre-owned, brand route, grade A." },
-  { id: "mercator-sneaker", kicker: "Automotive", title: "Motor-house court shoe", text: "Mercator sneakers. A parody marque, authenticated on the brand route." },
+  { id: "mercator-sneaker", kicker: "Automotive", title: "Motor-house court shoe", text: "Mercator sneakers. Authenticated on the brand route." },
   { id: "nfll-jersey", kicker: "Sports", title: "League jersey", text: "NFLL home shirt. Valuable pieces take the direct brand route." },
-  { id: "mcdan-jacket", kicker: "Food & Drinks", title: "Counter varsity", text: "McDanold's varsity. Gold letters, no real arches." }
+  { id: "mcdan-jacket", kicker: "Food & Drinks", title: "Counter varsity", text: "McDanold's varsity. Gold letters, the counter jacket people keep." }
 ];
 
 function initHome() {

@@ -38,13 +38,13 @@ function mountChrome() {
     '<div class="ambient" aria-hidden="true"><div class="vignette"></div>' +
       '<svg class="grain" xmlns="http://www.w3.org/2000/svg"><filter id="film"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#film)"/></svg>' +
     "</div>" +
-    '<div class="promo"><p>Sample storefront · Parody brands · Archive, retail, and the desk · Not a live market</p></div>' +
+    '<div class="promo"><p>Authenticated merch · Archive, retail and the desk · Sample storefront</p></div>' +
     '<header class="site-header">' +
       '<div class="header-main">' +
         '<a class="wordmark" href="index.html">' + escapeHtml(mark) + "</a>" +
         '<form class="search" action="shop.html" method="get" role="search">' +
           '<label class="sr-only" for="q">Search</label>' +
-          '<input id="q" name="q" type="search" placeholder="Search parody merch" autocomplete="off">' +
+          '<input id="q" name="q" type="search" placeholder="Search merch" autocomplete="off">' +
           '<button type="submit">Search</button>' +
         "</form>" +
         '<div class="header-tools">' +
@@ -65,7 +65,7 @@ function mountChrome() {
   var footer =
     '<footer class="site-footer"><div class="footer-inner">' +
       '<div class="footer-grid">' +
-        '<div><p class="wordmark wordmark-sm">' + escapeHtml(mark) + "</p><p>A marketplace for parody merch. Pre-owned and graded, new from the houses, and a desk that helps brands make more.</p></div>" +
+        '<div><p class="wordmark wordmark-sm">' + escapeHtml(mark) + "</p><p>The place you buy merch.</p></div>" +
         '<div><p class="footer-label">Shop</p><ul class="footer-links">' +
           '<li><a href="shop.html">All merch</a></li>' +
           '<li><a href="shop.html?line=archive">Pre-owned</a></li>' +
@@ -80,8 +80,8 @@ function mountChrome() {
           '<li><a href="cart.html">Cart</a></li>' +
         "</ul></div>" +
       "</div>" +
-      '<p class="demo-note">Demo catalog: placeholder items. Parody brands.</p>' +
-      '<p class="fine">Invented names and sample listings. Not affiliated with any real company. No order or inquiry is sent anywhere.</p>' +
+      '<p class="demo-note">Demo catalog: placeholder items.</p>' +
+      '<p class="fine">Orders and inquiries stay in this browser.</p>' +
     "</div></footer>";
 
   document.body.insertAdjacentHTML("afterbegin", header);

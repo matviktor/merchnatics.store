@@ -121,7 +121,7 @@ function renderShopHead() {
     document.title = "Search — " + brandMark();
   } else {
     title.textContent = "All merch";
-    deck.textContent = "Pre-owned parody pieces and new retail, on one floor.";
+    deck.textContent = "Pre-owned pieces and new retail, on one floor.";
     kicker.textContent = "Shop";
     document.title = "Shop — " + brandMark();
   }

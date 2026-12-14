@@ -4,9 +4,9 @@ A static storefront prototype for a fashion-culture marketplace: archive pieces,
 
 The wordmark is one string, `wordmark` in [`js/config.js`](js/config.js). The sample catalog is [`data/products.js`](data/products.js).
 
-Listings are fictional parody brands in the spirit of a game’s knockoff houses (a cola script, a motor-house shoe, a league jersey). The names and wordmarks are original jokes, not real companies and not another studio’s parody names. Product photos are plain studio shots with those wordmarks added locally. Nothing is for sale.
+The catalog is a demo of loved merch: a cola track jacket, a motor-house shoe, a league jersey. Product photos are studio shots with the house names printed on them. Nothing is for sale.
 
-Headings use Antonio, stored in `fonts/` (SIL Open Font License, see `fonts/OFL.txt`). Body text is Times New Roman. The parody wordmarks are already printed into the JPEGs in `images/`. Nothing is loaded from another site.
+Headings use Antonio, stored in `fonts/` (SIL Open Font License, see `fonts/OFL.txt`). Body text is Times New Roman. The house names are already printed into the JPEGs in `images/`. Nothing is loaded from another site.
 
 ## GitHub Pages
 

@@ -84,7 +84,7 @@ function authCardLine(product) {
 
 function originCopy(product) {
   if (!isArchive(product)) {
-    return "New " + lineLabel(product.line).toLowerCase() + " merchandise under " + displayBrand(product) + ". A sample release, not a real drop.";
+    return "New " + lineLabel(product.line).toLowerCase() + " merchandise from " + displayBrand(product) + ".";
   }
   if (product.status === "Unverified") {
     return "Unverified, origin not yet confirmed. The piece is still a commercial yes, and unverified does not mean fake.";
